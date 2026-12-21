@@ -1,9 +1,9 @@
 {
   "name": "CARA",
-  "equity": 2881.9,
+  "equity": 2876.91,
   "initial": 3000.0,
-  "pnl_usd": -118.1,
-  "pnl_pct": -3.94,
+  "pnl_usd": -123.09,
+  "pnl_pct": -4.1,
   "cash_usd": 2205.13,
   "holdings": {
     "BTCUSDT": 0.00455883,
@@ -36,8 +36,8 @@
   "allocation_pct": {
     "BTC": 7.4,
     "PAXG": 8.4,
-    "ETH": 7.7,
-    "USDT": 76.5
+    "ETH": 7.6,
+    "USDT": 76.6
   },
   "n_trades": 40,
   "last_trade": {
@@ -47,8 +47,8 @@
     "notional": 65.47,
     "price": 1510.15
   },
-  "bar_date": "2026-12-19",
-  "updated_at": "2026-12-20T05:24:47.682113+00:00",
+  "bar_date": "2026-12-20",
+  "updated_at": "2026-12-21T05:58:08.427595+00:00",
   "history": [
     {
       "date": "2026-07-03",
@@ -725,6 +725,10 @@
     {
       "date": "2026-12-19",
       "equity": 2881.9
+    },
+    {
+      "date": "2026-12-20",
+      "equity": 2876.91
     }
   ]
 }
