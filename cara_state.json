@@ -1,14 +1,14 @@
 {
   "name": "CARA",
-  "equity": 2891.48,
+  "equity": 2891.7,
   "initial": 3000.0,
-  "pnl_usd": -108.52,
-  "pnl_pct": -3.62,
-  "cash_usd": 2205.13,
+  "pnl_usd": -108.3,
+  "pnl_pct": -3.61,
+  "cash_usd": 2214.55,
   "holdings": {
     "BTCUSDT": 0.00455883,
     "PAXGUSDT": 0.06636791,
-    "ETHUSDT": 0.14116449
+    "XRPUSDT": 291.6131093
   },
   "positions": {
     "BTC": {
@@ -21,34 +21,34 @@
       "avg_cost": 4188.6146,
       "since": "2026-07-04T03:12:20.616520+00:00"
     },
-    "ETH": {
-      "qty": 0.14116449,
-      "avg_cost": 2590.7598,
-      "since": "2026-10-01T06:13:39.279097+00:00"
+    "XRP": {
+      "qty": 291.6131093,
+      "avg_cost": 0.7409,
+      "since": "2027-01-01T07:22:07.778934+00:00"
     }
   },
   "mode": "AKTIF",
   "held_assets": [
     "BTC",
     "PAXG",
-    "ETH"
+    "XRP"
   ],
   "allocation_pct": {
-    "BTC": 7.9,
-    "PAXG": 8.1,
-    "ETH": 7.8,
-    "USDT": 76.2
+    "BTC": 7.8,
+    "PAXG": 8.2,
+    "XRP": 7.5,
+    "USDT": 76.5
   },
-  "n_trades": 40,
+  "n_trades": 42,
   "last_trade": {
-    "time": "2026-12-10T14:39:02.802939+00:00",
-    "side": "JUAL",
-    "symbol": "ETH",
-    "notional": 65.47,
-    "price": 1510.15
+    "time": "2027-01-01T07:22:07.778934+00:00",
+    "side": "BELI",
+    "symbol": "XRP",
+    "notional": 215.74,
+    "price": 0.7398
   },
-  "bar_date": "2026-12-30",
-  "updated_at": "2026-12-31T06:57:56.750346+00:00",
+  "bar_date": "2026-12-31",
+  "updated_at": "2027-01-01T07:22:13.293286+00:00",
   "history": [
     {
       "date": "2026-07-03",
@@ -769,6 +769,10 @@
     {
       "date": "2026-12-30",
       "equity": 2891.48
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 2891.7
     }
   ]
 }
